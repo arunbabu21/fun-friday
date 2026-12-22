@@ -9,7 +9,7 @@ import { RouterLink } from '@angular/router';
 })
 export class Game6 {
   revealedCells: number[] = [];
-  currentImage: number | null = null;
+  currentImage: number | null = 1;
 
   revealCell(cellNumber: number) {
     if (!this.revealedCells.includes(cellNumber)) {
