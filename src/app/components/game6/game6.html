@@ -2,7 +2,7 @@
   <h1>Find the celebrity</h1>
   <div class="image-wrapper">
     @if (currentImage) {
-      <img [src]="'/assets/' + currentImage + '.jpg'" alt="Game Image" class="background-image" />
+      <img [src]="'./assets/' + currentImage + '.jpg'" alt="Game Image" class="background-image" />
     } @else {
       <div class="no-image-placeholder">Select an image to start</div>
     }
